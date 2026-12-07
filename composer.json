@@ -3,7 +3,7 @@
         { "type": "vcs", "url": "https://github.com/bizbudding/deployable-guard" }
     ],
     "require": {
-        "yahnis-elsts/plugin-update-checker": "^5"
+        "yahnis-elsts/plugin-update-checker": "^6"
     },
     "require-dev": {
         "bizbudding/deployable-guard": "^1"
