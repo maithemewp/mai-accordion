@@ -4,7 +4,8 @@
  * Plugin Name:     Mai Accordion
  * Plugin URI:      https://bizbudding.com/mai-design-pack/
  * Description:     Add JS-free accordion toggles for displaying expandable FAQs, transcripts, resources, research, etc.
- * Version:         1.6.6
+ * Version:         1.6.7
+ * Requires PHP:    8.1
  *
  * Author:          BizBudding
  * Author URI:      https://bizbudding.com
@@ -14,7 +15,7 @@
 if ( ! defined( 'ABSPATH' ) ) exit;
 
 // Must be at the top of the file.
-use YahnisElsts\PluginUpdateChecker\v5\PucFactory;
+use YahnisElsts\PluginUpdateChecker\v6\PucFactory;
 
 /**
  * Main Mai_Accordion_Plugin Class.
@@ -91,7 +92,7 @@ final class Mai_Accordion_Plugin {
 	private function setup_constants() {
 		// Plugin version.
 		if ( ! defined( 'MAI_ACCORDION_VERSION' ) ) {
-			define( 'MAI_ACCORDION_VERSION', '1.6.6' );
+			define( 'MAI_ACCORDION_VERSION', '1.6.7' );
 		}
 
 		// Plugin Folder Path.
@@ -165,7 +166,7 @@ final class Mai_Accordion_Plugin {
 	 */
 	public function updater() {
 		// Bail if plugin updater is not loaded.
-		if ( ! class_exists( 'YahnisElsts\PluginUpdateChecker\v5\PucFactory' ) ) {
+		if ( ! class_exists( 'YahnisElsts\PluginUpdateChecker\v6\PucFactory' ) ) {
 			return;
 		}
 
