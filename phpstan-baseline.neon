@@ -1,0 +1,223 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Function get_field not found\.$#'
+			identifier: function.notFound
+			count: 2
+			path: blocks/accordion-item/block.php
+
+		-
+			message: '#^Result of method Mai_Accordion_Item\:\:get\(\) \(void\) is used\.$#'
+			identifier: method.void
+			count: 1
+			path: blocks/accordion-item/block.php
+
+		-
+			message: '#^Array has 2 duplicate keys with value ''type'' \(''type'', ''type''\)\.$#'
+			identifier: array.duplicateKey
+			count: 1
+			path: blocks/accordion/block.php
+
+		-
+			message: '#^Function get_field not found\.$#'
+			identifier: function.notFound
+			count: 2
+			path: blocks/accordion/block.php
+
+		-
+			message: '#^Result of method Mai_Accordion\:\:get\(\) \(void\) is used\.$#'
+			identifier: method.void
+			count: 1
+			path: blocks/accordion/block.php
+
+		-
+			message: '#^Function genesis_markup not found\.$#'
+			identifier: function.notFound
+			count: 3
+			path: classes/class-accordion-item.php
+
+		-
+			message: '#^Function mai_add_classes not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: classes/class-accordion-item.php
+
+		-
+			message: '#^Function mai_get_processed_content not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: classes/class-accordion-item.php
+
+		-
+			message: '#^Method Mai_Accordion_Item\:\:get\(\) with return type void returns mixed but should not return anything\.$#'
+			identifier: return.void
+			count: 1
+			path: classes/class-accordion-item.php
+
+		-
+			message: '#^Method Mai_Accordion_Item\:\:get_defaults\(\) with return type void returns array\<string, string\|false\> but should not return anything\.$#'
+			identifier: return.void
+			count: 1
+			path: classes/class-accordion-item.php
+
+		-
+			message: '#^Method Mai_Accordion_Item\:\:get_sanitized_args\(\) with return type void returns mixed but should not return anything\.$#'
+			identifier: return.void
+			count: 1
+			path: classes/class-accordion-item.php
+
+		-
+			message: '#^Parameter \#2 \$defaults of function wp_parse_args expects array, null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: classes/class-accordion-item.php
+
+		-
+			message: '#^Result of method Mai_Accordion_Item\:\:get_defaults\(\) \(void\) is used\.$#'
+			identifier: method.void
+			count: 1
+			path: classes/class-accordion-item.php
+
+		-
+			message: '#^Result of method Mai_Accordion_Item\:\:get_sanitized_args\(\) \(void\) is used\.$#'
+			identifier: method.void
+			count: 1
+			path: classes/class-accordion-item.php
+
+		-
+			message: '#^Constant MAI_ACCORDION_PLUGIN_DIR not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: classes/class-accordion.php
+
+		-
+			message: '#^Constant MAI_ACCORDION_PLUGIN_URL not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: classes/class-accordion.php
+
+		-
+			message: '#^Function genesis_markup not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: classes/class-accordion.php
+
+		-
+			message: '#^Function mai_add_classes not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: classes/class-accordion.php
+
+		-
+			message: '#^Function mai_get_processed_content not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: classes/class-accordion.php
+
+		-
+			message: '#^Method Mai_Accordion\:\:get\(\) with return type void returns mixed but should not return anything\.$#'
+			identifier: return.void
+			count: 1
+			path: classes/class-accordion.php
+
+		-
+			message: '#^Method Mai_Accordion\:\:get_defaults\(\) with return type void returns array\<string, string\|false\> but should not return anything\.$#'
+			identifier: return.void
+			count: 1
+			path: classes/class-accordion.php
+
+		-
+			message: '#^Method Mai_Accordion\:\:get_sanitized_args\(\) with return type void returns mixed but should not return anything\.$#'
+			identifier: return.void
+			count: 1
+			path: classes/class-accordion.php
+
+		-
+			message: '#^Parameter \#2 \$defaults of function wp_parse_args expects array, null given\.$#'
+			identifier: argument.type
+			count: 1
+			path: classes/class-accordion.php
+
+		-
+			message: '#^Result of method Mai_Accordion\:\:get_defaults\(\) \(void\) is used\.$#'
+			identifier: method.void
+			count: 1
+			path: classes/class-accordion.php
+
+		-
+			message: '#^Result of method Mai_Accordion\:\:get_sanitized_args\(\) \(void\) is used\.$#'
+			identifier: method.void
+			count: 1
+			path: classes/class-accordion.php
+
+		-
+			message: '#^Function mai_get_accordion\(\) should return string but returns null\.$#'
+			identifier: return.type
+			count: 1
+			path: includes/functions.php
+
+		-
+			message: '#^Function mai_get_accordion_item\(\) should return string but returns null\.$#'
+			identifier: return.type
+			count: 1
+			path: includes/functions.php
+
+		-
+			message: '#^Result of method Mai_Accordion\:\:get\(\) \(void\) is used\.$#'
+			identifier: method.void
+			count: 1
+			path: includes/functions.php
+
+		-
+			message: '#^Result of method Mai_Accordion_Item\:\:get\(\) \(void\) is used\.$#'
+			identifier: method.void
+			count: 1
+			path: includes/functions.php
+
+		-
+			message: '#^PHPDoc tag @param references unknown parameter\: \$block$#'
+			identifier: parameter.notFound
+			count: 1
+			path: includes/schema.php
+
+		-
+			message: '#^PHPDoc tag @param references unknown parameter\: \$instance$#'
+			identifier: parameter.notFound
+			count: 1
+			path: includes/schema.php
+
+		-
+			message: '#^Constant MAI_ACCORDION_CLASSES_DIR not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: mai-accordion.php
+
+		-
+			message: '#^Constant MAI_ACCORDION_INCLUDES_DIR not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: mai-accordion.php
+
+		-
+			message: '#^Method Mai_Accordion_Plugin\:\:run\(\) has invalid return type Mai_Accordion_Blocks\.$#'
+			identifier: class.notFound
+			count: 1
+			path: mai-accordion.php
+
+		-
+			message: '#^Method Mai_Accordion_Plugin\:\:run\(\) should return Mai_Accordion_Blocks but empty return statement found\.$#'
+			identifier: return.empty
+			count: 1
+			path: mai-accordion.php
+
+		-
+			message: '#^Method Mai_Accordion_Plugin\:\:run\(\) should return Mai_Accordion_Blocks but return statement is missing\.$#'
+			identifier: return.missing
+			count: 1
+			path: mai-accordion.php
+
+		-
+			message: '#^Static property Mai_Accordion_Plugin\:\:\$instance \(Mai_Accordion_Plugin\) in isset\(\) is not nullable\.$#'
+			identifier: isset.property
+			count: 1
+			path: mai-accordion.php
