@@ -15,12 +15,11 @@ Nothing.
 
 ## Verify
 
-- `zsh ~/Plugins/.agents/audit.sh mai-accordion` prints only the plugin name.
 - `composer install && composer stan` reports no errors.
 - `php <deployable-guard v1>/bin/deployable-guard check --root=.` prints OK.
 
 ## Gotchas
 
-- `.distignore` and `.gitattributes` here are the fleet source. Every other plugin's copy must be byte-identical; `~/Plugins/.agents/conventions.sh` checks against these.
+- `.distignore` and `.gitattributes` match the master copies in the mai-plugins package, which the check compares against.
 - Paid plugin: pushing an annotated `X.Y.Z` tag creates the GitHub Release through `.github/workflows/release.yml`.
 - A dev `composer install` writes dev packages into `vendor/composer/installed.json`. Run `composer install --no-dev && composer dump-autoload --no-dev` before committing vendor.
